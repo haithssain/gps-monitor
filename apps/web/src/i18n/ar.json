@@ -1,0 +1,14 @@
+{
+  "appName": "GPS Monitor Vehicle",
+  "dashboard": "لوحة التحكم",
+  "vehicles": "المركبات",
+  "geofences": "المناطق الجغرافية",
+  "routes": "المسارات",
+  "alerts": "التنبيهات",
+  "billing": "الفوترة",
+  "lastPosition": "آخر موقع",
+  "offline": "غير متصل",
+  "outsideZone": "تم رصد مغادرة المنطقة",
+  "monthlyPlan": "اشتراك شهري",
+  "oneTimePlan": "شراء لمرة واحدة"
+}

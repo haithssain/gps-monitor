@@ -1,0 +1,7 @@
+{
+  "fr": { "name": "Français", "direction": "ltr", "messages": "./fr.json" },
+  "en": { "name": "English", "direction": "ltr", "messages": "./en.json" },
+  "de": { "name": "Deutsch", "direction": "ltr", "messages": "./de.json" },
+  "ar": { "name": "العربية", "direction": "rtl", "messages": "./ar.json" },
+  "zh": { "name": "中文", "direction": "ltr", "messages": "./zh.json" }
+}

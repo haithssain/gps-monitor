@@ -1,0 +1,14 @@
+{
+  "appName": "GPS Monitor Vehicle",
+  "dashboard": "仪表板",
+  "vehicles": "车辆",
+  "geofences": "地理围栏",
+  "routes": "路线",
+  "alerts": "警报",
+  "billing": "账单",
+  "lastPosition": "最后位置",
+  "offline": "离线",
+  "outsideZone": "检测到驶出区域",
+  "monthlyPlan": "月度订阅",
+  "oneTimePlan": "一次性购买"
+}

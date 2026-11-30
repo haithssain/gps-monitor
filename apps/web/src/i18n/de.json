@@ -1,0 +1,14 @@
+{
+  "appName": "GPS Monitor Vehicle",
+  "dashboard": "Dashboard",
+  "vehicles": "Fahrzeuge",
+  "geofences": "Geozonen",
+  "routes": "Routen",
+  "alerts": "Warnungen",
+  "billing": "Abrechnung",
+  "lastPosition": "Letzte Position",
+  "offline": "Offline",
+  "outsideZone": "Verlassen der Zone erkannt",
+  "monthlyPlan": "Monatsabonnement",
+  "oneTimePlan": "Einmalkauf"
+}

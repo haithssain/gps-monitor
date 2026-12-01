@@ -4,7 +4,19 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "build": "node --check apps/api/src/server.mjs && node --check apps/api/src/app.mjs && node --check apps/api/src/auth.mjs && node --check apps/api/src/provider-config.mjs && node --check apps/worker/src/location-retention.mjs && node --check apps/worker/src/purge-location-history.mjs",
     "start": "node apps/api/src/server.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "retention:purge": "node apps/worker/src/purge-location-history.mjs"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/helmet": "^13.2.0",
+    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger-ui": "^6.1.5",
+    "fastify": "^5.12.8",
+    "jose": "^5.9.6",
+    "pg": "^8.13.1"
   }
 }
